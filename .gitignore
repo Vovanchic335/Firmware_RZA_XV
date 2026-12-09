@@ -1,0 +1,36 @@
+# Build directories
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Debug probes
+*.jlink
+*.stlink
+
+# Generated documentation
+docs/html/
+docs/latex/
+
+# Test coverage
+*.gcno
+*.gcda
+*.gcov
+coverage/
