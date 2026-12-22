@@ -34,3 +34,12 @@ docs/latex/
 *.gcda
 *.gcov
 coverage/
+
+# Secrets and field materials (never commit)
+service_account.json
+client_secrets1.json
+settings.json
+logs_RZ/
+Firmware_OLD/
+gui/dist/
+gui/*.spec
